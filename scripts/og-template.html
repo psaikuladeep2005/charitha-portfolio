@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: 'Inter'; src: url('./fonts/inter-latin.woff2') format('woff2'); font-weight: 100 900; }
+  @font-face { font-family: 'Space Grotesk'; src: url('./fonts/space-grotesk-latin.woff2') format('woff2'); font-weight: 300 700; }
+  @font-face { font-family: 'JetBrains Mono'; src: url('./fonts/jetbrains-mono-latin.woff2') format('woff2'); font-weight: 100 800; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1200px; height: 630px; overflow: hidden; position: relative;
+    background: #06070c; color: #fff; font-family: 'Inter', sans-serif;
+    padding: 64px 72px; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .grid {
+    position: absolute; inset: 0;
+    background-image: linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 56px 56px;
+    -webkit-mask-image: radial-gradient(ellipse 80% 80% at 30% 40%, #000 30%, transparent 100%);
+    mask-image: radial-gradient(ellipse 80% 80% at 30% 40%, #000 30%, transparent 100%);
+  }
+  .glow1 { position: absolute; width: 560px; height: 560px; border-radius: 50%; background: rgba(139,92,246,0.22); filter: blur(120px); top: -200px; left: 120px; }
+  .glow2 { position: absolute; width: 480px; height: 480px; border-radius: 50%; background: rgba(34,211,238,0.14); filter: blur(120px); bottom: -220px; right: -60px; }
+  .top { position: relative; display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .logo {
+    width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center;
+    background: linear-gradient(135deg, #8b5cf6, #6366f1, #22d3ee);
+    font-family: 'Space Grotesk'; font-weight: 700; font-size: 22px; letter-spacing: -0.5px;
+    box-shadow: 0 12px 32px rgba(139,92,246,0.35);
+  }
+  .brand-text { font-family: 'JetBrains Mono'; font-size: 15px; color: #94a3b8; letter-spacing: 0.16em; text-transform: uppercase; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 999px;
+    border: 1px solid rgba(52,211,153,0.25); background: rgba(16,185,129,0.08);
+    color: #a7f3d0; font-size: 15px; font-weight: 500;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #34d399; box-shadow: 0 0 12px #34d399; }
+  .middle { position: relative; margin-top: 12px; }
+  .eyebrow { font-family: 'JetBrains Mono'; font-size: 18px; color: #c4b5fd; margin-bottom: 14px; letter-spacing: 0.04em; }
+  h1 { font-family: 'Space Grotesk'; font-size: 82px; line-height: 1.02; font-weight: 700; letter-spacing: -0.035em; }
+  .grad { background: linear-gradient(110deg, #ffffff 5%, #d8ccff 40%, #8b5cf6 70%, #67e8f9 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .role { margin-top: 22px; font-family: 'Space Grotesk'; font-size: 28px; font-weight: 500; color: #e2e8f0; }
+  .desc { margin-top: 10px; font-size: 19px; color: #94a3b8; }
+  .bottom { position: relative; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.09); padding-top: 28px; }
+  .chips { display: flex; gap: 10px; }
+  .chip { font-family: 'JetBrains Mono'; font-size: 14px; color: #cbd5e1; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); padding: 8px 14px; border-radius: 10px; }
+  .stat { text-align: right; }
+  .stat-val { font-family: 'Space Grotesk'; font-size: 32px; font-weight: 700; color: #fff; line-height: 1; }
+  .stat-lbl { font-size: 13px; color: #94a3b8; margin-top: 6px; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="glow1"></div>
+  <div class="glow2"></div>
+
+  <div class="top">
+    <div class="brand">
+      <div class="logo">PC</div>
+      <div class="brand-text">Portfolio · 2026</div>
+    </div>
+    <div class="pill"><span class="dot"></span>Open to 2027 New Grad &amp; Intern Roles</div>
+  </div>
+
+  <div class="middle">
+    <div class="eyebrow">B.E. Information Science &amp; Engineering · RNSIT Bengaluru</div>
+    <h1>Parlapalli <span class="grad">Charitha.</span></h1>
+    <div class="role">Full-Stack &amp; AI Web Developer</div>
+    <div class="desc">Building thoughtful, scalable web &amp; AI-powered experiences.</div>
+  </div>
+
+  <div class="bottom">
+    <div class="chips">
+      <span class="chip">React.js</span>
+      <span class="chip">Python</span>
+      <span class="chip">JavaScript</span>
+      <span class="chip">Node.js</span>
+      <span class="chip">SQL</span>
+    </div>
+    <div class="stat">
+      <div class="stat-val">9.08 CGPA</div>
+      <div class="stat-lbl">Class of 2027 · Bengaluru, India</div>
+    </div>
+  </div>
+</body>
+</html>
